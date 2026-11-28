@@ -32,7 +32,7 @@ CrewAI requires Python3.10–3.13. Complete Linux installation, tests and clean-
 
 ## 2. Register, sign in and obtain your own Token
 
-1. Open [Ace Data Cloud → Applications](https://platform.acedata.cloud/console/applications?utm_source=pypi&utm_medium=referral&utm_campaign=evergreen&utm_content=sunocrewai_package_api_key). Register or sign in. If needed, choose **Initialize General Application**.
+1. Open [Ace Data Cloud → Applications](https://platform.acedata.cloud/console/applications?utm_source=pypi&utm_medium=referral&utm_campaign=evergreen&utm_content=sunocrewai_package_api_key). Register or sign in.
 2. Open **General application**. Check **Suno** access, current price and balance before generating. A service-specific application can only use its allowed service.
 3. Copy the selected API key with the copy icon **1**, or choose **Manage Keys** **2** to create a separate key.
 
