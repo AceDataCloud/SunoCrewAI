@@ -30,7 +30,7 @@ Python3.10–3.13。Linux完整依赖/测试/干净wheel已通过；Intel macOS�
 
 ## 获取自己的 API Token
 
-1. 打开 [Ace Applications](https://platform.acedata.cloud/console/applications?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=sunocrewai_readme_zh_api_key)，注册并登录。必要时选择 **Initialize General Application**。
+1. 打开 [Ace Applications](https://platform.acedata.cloud/console/applications?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=sunocrewai_readme_zh_api_key)，注册并登录。
 2. 打开 **General application**，确认 Suno 权限、当前余额和[价格](https://platform.acedata.cloud/models?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=sunocrewai_readme_zh_pricing)。服务专属应用只支持授权的服务。
 3. 点击下图 **1** 复制已有 Key，或 **2 Manage Keys → Create** 创建独立 Key。
 
