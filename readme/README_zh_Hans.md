@@ -38,9 +38,7 @@ Python3.10–3.13。Linux完整依赖/测试/干净wheel已通过；Intel macOS�
 
 4. 将新 Key 命名为 `CrewAI Suno`，按需配置过期、额度和权限。若启用 **Allowed APIs**，同时允许 `/suno/audios` 与 `/suno/tasks`。
 
-![创建专用 Key 的历史真实截图](../assets/tutorial/create-api-key-en.png)
-
-图片于 2026-10-18 从 SunoDify 固定版本原样复用，来源见 [source.json](../assets/tutorial/source.json)。第二图历史名称是 `Dify tutorial`，这里只是示例，请填写 `CrewAI Suno`。没有可见真实凭据。
+图片于 2026-10-18 从 SunoDify 固定版本原样复用，来源见 [source.json](../assets/tutorial/source.json)。可将密钥命名为 `CrewAI Suno`。没有可见真实凭据。
 
 用安全输入或密钥管理器设置环境变量 `ACEDATACLOUD_API_KEY`。只放 Token 原文，不加 `Bearer`、引号或空格；不要用 platform 管理 Token，也不要把 Key 放进 prompt 或提交到 `.env`。工具可从安全凭据存储接收 `api_key=...`，序列化不包含它。
 
