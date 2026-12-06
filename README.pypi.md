@@ -2,7 +2,7 @@
 
 Generate Suno music and retrieve the same asynchronous task from native CrewAI tools. **Ace Data Cloud provides this integration; it is not an official Suno or CrewAI product.**
 
-[简体中文](https://github.com/AceDataCloud/SunoCrewAI/blob/5b3bc4d597f5fb046b1d6298d5e833ad7f2b29fb/readme/README_zh_Hans.md) · [Current models and pricing](https://platform.acedata.cloud/models?utm_source=pypi&utm_medium=referral&utm_campaign=evergreen&utm_content=sunocrewai_package_pricing)
+[简体中文](https://github.com/AceDataCloud/SunoCrewAI/blob/5b3bc4d597f5fb046b1d6298d5e833ad7f2b29fb/readme/README_zh_Hans.md) · [Current models and pricing](https://platform.acedata.cloud/models?utm_source=pypi&utm_medium=referral&utm_campaign=evergreen)
 
 ## 1. Install the stable release
 
@@ -26,13 +26,13 @@ Or install the exact merged source:
 uv add 'crewai-suno @ git+https://github.com/AceDataCloud/SunoCrewAI.git@5b3bc4d597f5fb046b1d6298d5e833ad7f2b29fb'
 ```
 
-[Stable release](https://github.com/AceDataCloud/SunoCrewAI/releases/tag/v0.1.0) · [Merged source](https://github.com/AceDataCloud/SunoCrewAI/commit/5b3bc4d597f5fb046b1d6298d5e833ad7f2b29fb). Tags and pages are informational; the immutable source SHA or wheel SHA256 binds the artifact. Historical previews remain unchanged and are not the recommended version. The PyPI 0.1.0 wheel was read back on 2026-11-15 with the same SHA256 as this GitHub asset. Registry publication and official CrewAI inclusion are separate. The published 0.1.0 package description was frozen before its first PyPI upload and may still describe PyPI as pending; this current README records the verified distribution state.
+[Stable release](https://github.com/AceDataCloud/SunoCrewAI/releases/tag/v0.1.0) · [Merged source](https://github.com/AceDataCloud/SunoCrewAI/commit/5b3bc4d597f5fb046b1d6298d5e833ad7f2b29fb).
 
 CrewAI requires Python3.10–3.13. Complete Linux installation, tests and clean-wheel checks passed. Intel macOS may lack the mandatory lancedb wheel; use a supported Linux environment instead of skipping dependencies for production.
 
 ## 2. Register, sign in and obtain your own Token
 
-1. Open [Ace Data Cloud → Applications](https://platform.acedata.cloud/console/applications?utm_source=pypi&utm_medium=referral&utm_campaign=evergreen&utm_content=sunocrewai_package_api_key). Register or sign in.
+1. Open [Ace Data Cloud → Applications](https://platform.acedata.cloud/console/applications?utm_source=pypi&utm_medium=referral&utm_campaign=evergreen). Register or sign in.
 2. Open **General application**. Check **Suno** access, current price and balance before generating. A service-specific application can only use its allowed service.
 3. Copy the selected API key with the copy icon **1**, or choose **Manage Keys** **2** to create a separate key.
 
@@ -45,6 +45,10 @@ CrewAI requires Python3.10–3.13. Complete Linux installation, tests and clean-
 These redacted screenshots are reused unchanged from the Ace SunoDify tutorial, revision `8d3d03570e73324220f111f7fe343da0792a8071`, retrieved 2026-10-18. The historical name `Dify tutorial` in the second screenshot is only an example; use `CrewAI Suno`. No visible real credential is included. See [image sources](https://raw.githubusercontent.com/AceDataCloud/SunoCrewAI/5b3bc4d597f5fb046b1d6298d5e833ad7f2b29fb/assets/tutorial/source.json).
 
 Set the raw API-consumer Token in the environment variable `ACEDATACLOUD_API_KEY` using your secret manager or terminal's secure input. Do not prepend `Bearer`, use a platform management Token, put the key in prompts, or commit `.env` files. Tools also accept `api_key=...` when a secure credential store supplies it; it is excluded from serialization.
+
+```bash
+export ACEDATACLOUD_API_KEY="YOUR_APPLICATION_API_KEY"
+```
 
 ## 3. Add the named Suno tools to your CrewAI agent
 
@@ -67,7 +71,7 @@ These are actual CrewAI `BaseTool` implementations with input schemas and discov
 
 ## 4. First use: submit once, then query the same ID
 
-First inspect the current [model and price catalog](https://platform.acedata.cloud/models?utm_source=pypi&utm_medium=referral&utm_campaign=evergreen&utm_content=sunocrewai_package_first_use). Select a currently supported Suno model; `chirp-v6` is an example from the current Suno API contract, not a permanent default.
+First inspect the current [model and price catalog](https://platform.acedata.cloud/models?utm_source=pypi&utm_medium=referral&utm_campaign=evergreen). Select a currently supported Suno model; `chirp-v6` is an example from the current Suno API contract, not a permanent default.
 
 A generation invocation is **billable**. Run it only after agreeing the model and budget:
 
