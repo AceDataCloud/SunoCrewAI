@@ -4,6 +4,8 @@ Generate Suno music and retrieve the same asynchronous task from native CrewAI t
 
 [简体中文](https://github.com/AceDataCloud/SunoCrewAI/blob/5b3bc4d597f5fb046b1d6298d5e833ad7f2b29fb/readme/README_zh_Hans.md) · [Current models and pricing](https://platform.acedata.cloud/models?utm_source=pypi&utm_medium=referral&utm_campaign=evergreen)
 
+To generate a song with V6.1, set `model` to `chirp-v6.1`. Choose `chirp-v6.1-wild` for more variation in style and instrumentation.
+
 ## 1. Install the stable release
 
 The Ace-maintained **Suno** native CrewAI tools are merged on main and released as **0.1.0**. This standalone service package is now available on [PyPI](https://pypi.org/project/crewai-suno/0.1.0/). It is **not an official CrewAI/AMP catalog listing**. Install it by its own package name:
