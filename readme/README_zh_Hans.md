@@ -2,6 +2,8 @@
 
 本集成由 **Ace Data Cloud** 提供，不是 Suno 或 CrewAI 官方产品。独立 Suno 品牌包，不是 17 服务合集。[English](../README.md)
 
+生成歌曲时可显式设置 `model` 为 `chirp-v6.1`，或选择 `chirp-v6.1-wild` 探索更多曲风与配器变化。
+
 ## 安装正式版本
 
 Ace维护的独立 **Suno** CrewAI原生工具已合并main并发布 **0.1.0**。现已可从 [PyPI](https://pypi.org/project/crewai-suno/0.1.0/) 按独立包名安装；这仍不代表CrewAI/AMP官方目录收录：
